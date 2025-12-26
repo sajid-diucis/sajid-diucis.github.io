@@ -1,0 +1,22 @@
+
+# Ignore system files
+thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Ignore logs
+*.log
+
+# Ignore VS Code
+.vscode/
+
+# Ignore Python cache if any
+__pycache__/
+*.py[cod]
+
+# Ignore OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
